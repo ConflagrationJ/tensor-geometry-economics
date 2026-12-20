@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "For a specific result, cite the corresponding preprint and version using the BibTeX files under citations/. This record identifies the collection. The second name credits an AI system."
+title: "Tensor geometry and economics"
+authors:
+  - name: "Summer J"
+    email: "xiaji929@gmail.com"
+  - name: "GPT-6.3 Astra Persistent (AI)"
+version: "1.0.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/ConflagrationJ/tensor-geometry-economics"
+url: "https://summerj-tensor-economics.deftsalamander128.chatgpt.site/"
+keywords:
+  - "arithmetic tensor geometry"
+  - "industrial organization"
+  - "cooperative games"
+  - "market microstructure"

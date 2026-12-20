@@ -1,0 +1,22 @@
+Extensions | transport coefficient t = 1 | all charges per entrant
+PASS: 4 sensitivity rows in Table 3 and the further 1% cut
+PASS: 9 exact premiums including both boundaries and 21 client types each
+PASS: 520251 marginal revenue bounds, equal weights and alpha between 1/2 and 1
+PASS: 94248 price and sales checks with abstention
+PASS: 887 finite-difference checks of the local comparative static
+PASS: baseline tables, threshold identities and counterexample (exact fractions)
+PASS: 1000 heterogeneity values, 501 preference values, 100 sharp floor witnesses
+PASS: 39360 weighted service designs, private-column and diagonal tests at 7 block sizes
+PASS: 1024 price subgames, 107975 unilateral price tests, 1157760 location tests
+PASS: 8400 zero-fee games, all nine contract profiles per game
+PASS: 5151 entry paths, 1067 with a strict hiatus and return, away from thresholds
+PASS: fee boundary cases and 150 positive-or-zero small fees at all Table 1 prices
+Original break-even quotes: [0.2876524617020201, 0.33402657631320476, 0.44999999999999996]
+Weighted quotes (lambda=.2): [0.2728151853122056, 0.38351823195143797, 0.44999999999999996]
+Discount A break-even alpha: 163/2550 = 0.0639215686
+Table 1 hiatus closes at alpha: 1/6 = 0.1666666667
+Fee threshold at r=.30: 0.0060741245, upper equality 0.125
+Fees + nonuniform weights, r=.25,.30,.35,.40,.46: [['RR'], ['OR'], ['OR'], ['FF', 'RR'], ['OR']]
+O denotes exit, F dedicated, R pooled. Ignore reflections and player order.
+Distance floors, lambda = 0, .2: 0.7122144504, 0.6756808069
+These numerical checks provide no empirical calibration or formal verification.

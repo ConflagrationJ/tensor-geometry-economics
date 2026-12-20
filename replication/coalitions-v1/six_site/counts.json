@@ -1,0 +1,24 @@
+{
+  "cases": 583,
+  "checks": 28143,
+  "labeled": {
+    "cut": 94871,
+    "layers": 105140,
+    "partition": 203
+  },
+  "labeled_total": 200214,
+  "layers": 388,
+  "support_sizes": {
+    "1": 1,
+    "2": 31,
+    "3": 180,
+    "4": 1910,
+    "5": 18780,
+    "6": 179312
+  },
+  "types": {
+    "cut": 263,
+    "layers": 309,
+    "partition": 11
+  }
+}

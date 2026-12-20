@@ -1,0 +1,12 @@
+Entry selection, surplus and auxiliary checks
+Pure location and price continuations. No pooling or entry fee. t=1.
+PASS  All 3x3 simultaneous profiles and all sequential follower plans in 7370 games off break-even.
+PASS  208 tariff pairs and 12603 interior loss nodes, with a rational sequence approaching the sharp bound.
+Joint entry probability infimum (656/683)^2 = 0.922499780273.
+With abstention and V >= 2: (560/587)^2 = 0.910122500863.
+At r=.30: p=0.989090909091, both=0.978300826446, expected number=1.978181818182.
+PASS  Consumer and total surplus rankings for 4000000 comparisons at V = (2.0, 2.25, 3.0, 10.0).
+PASS  Small-distance bound 5/12 and 18 H >= 217/48 by exact arithmetic, plus 96390 derivative checks.
+PASS  Finite allowance eta=0.010621186106, Delta=0.015597388973, lower bill=0.378152611027.
+PASS  Synthetic two-field pilot with 64 inputs per rule, two quotes and two indifference prices.
+The checks do not prove the theorems, validate the external arithmetic estimate or provide market data.

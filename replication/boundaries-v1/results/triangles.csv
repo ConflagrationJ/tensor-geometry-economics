@@ -1,0 +1,5 @@
+w,k,layer_size,target_size,valid_paths
+1,2,2,4,4
+2,3,15,16,16
+3,3,15,64,64
+4,3,15,256,256

@@ -1,0 +1,303 @@
+{
+  "seed": 20261220,
+  "s": 3.1622776601683795,
+  "r": 1.0,
+  "lam": 2.0,
+  "sigma": 2.0,
+  "firms": 8,
+  "potential": {
+    "trials": 180,
+    "endpoint_sets": 12484,
+    "largest_absolute_increment_error": 1.4210854715202004e-13
+  },
+  "threshold": {
+    "logarithmic_grid_points": 324081
+  },
+  "asymmetric": {
+    "probability": [
+      0.0,
+      0.1,
+      0.7,
+      1.0,
+      1.0
+    ],
+    "order": [
+      0.5705783213845996,
+      0.5884578280563125,
+      0.7247147660729565,
+      0.8196041022630386,
+      0.8196041022630386
+    ],
+    "gross": [
+      0.41490886737635496,
+      0.4413192501574925,
+      0.6693548321152303,
+      0.8561116944130424,
+      0.8561116944130424
+    ],
+    "fee": [
+      0.4563997541139905,
+      0.4413192501574925,
+      0.6693548321152303,
+      0.7705005249717382,
+      0.7705005249717382
+    ],
+    "quote": 0.7744481834490997,
+    "groups": 32,
+    "nonzero_groups": 4
+  },
+  "extra_pure_gap": {
+    "G1": 0.4904693027555518,
+    "G2": 0.4657540002226265,
+    "D1": 0.4811648252728529,
+    "mixed": {
+      "fee": 0.475,
+      "M": 2,
+      "prob": 0.7851677890406221,
+      "mean_active": 1.5703355780812442,
+      "impact": 0.014705082283770658,
+      "size": 0.9606552854000582,
+      "conditional_gross": 0.47499999999999987,
+      "explained": 0.0221833691272953
+    }
+  },
+  "perturbation": {
+    "two_dimensional_cases": 10100
+  },
+  "dense": {
+    "integer_targets": 181088,
+    "examples": [
+      {
+        "d": 2,
+        "retained_pairs": 1,
+        "minimum_rows": 4,
+        "ac": 1,
+        "bd": 1,
+        "achieved_pairs": 1
+      },
+      {
+        "d": 2,
+        "retained_pairs": 2,
+        "minimum_rows": 6,
+        "ac": 1,
+        "bd": 2,
+        "achieved_pairs": 2
+      },
+      {
+        "d": 2,
+        "retained_pairs": 3,
+        "minimum_rows": 8,
+        "ac": 2,
+        "bd": 2,
+        "achieved_pairs": 4
+      },
+      {
+        "d": 2,
+        "retained_pairs": 4,
+        "minimum_rows": 8,
+        "ac": 2,
+        "bd": 2,
+        "achieved_pairs": 4
+      },
+      {
+        "d": 16,
+        "retained_pairs": 1,
+        "minimum_rows": 4,
+        "ac": 1,
+        "bd": 1,
+        "achieved_pairs": 1
+      },
+      {
+        "d": 16,
+        "retained_pairs": 2,
+        "minimum_rows": 6,
+        "ac": 1,
+        "bd": 2,
+        "achieved_pairs": 2
+      },
+      {
+        "d": 16,
+        "retained_pairs": 3,
+        "minimum_rows": 8,
+        "ac": 2,
+        "bd": 2,
+        "achieved_pairs": 4
+      },
+      {
+        "d": 16,
+        "retained_pairs": 5,
+        "minimum_rows": 10,
+        "ac": 2,
+        "bd": 3,
+        "achieved_pairs": 6
+      },
+      {
+        "d": 16,
+        "retained_pairs": 64,
+        "minimum_rows": 32,
+        "ac": 8,
+        "bd": 8,
+        "achieved_pairs": 64
+      },
+      {
+        "d": 16,
+        "retained_pairs": 128,
+        "minimum_rows": 46,
+        "ac": 11,
+        "bd": 12,
+        "achieved_pairs": 132
+      },
+      {
+        "d": 16,
+        "retained_pairs": 192,
+        "minimum_rows": 56,
+        "ac": 14,
+        "bd": 14,
+        "achieved_pairs": 196
+      },
+      {
+        "d": 16,
+        "retained_pairs": 256,
+        "minimum_rows": 64,
+        "ac": 16,
+        "bd": 16,
+        "achieved_pairs": 256
+      }
+    ]
+  },
+  "binary": {
+    "single_layouts_below_F": 55,
+    "possible_pairs_below_F": 1,
+    "fee_table": [
+      0.256,
+      0.448,
+      0.64
+    ],
+    "max_net_upper": 0.05199999999999999,
+    "split_net": 0.05199999999999999,
+    "full_net_vs_half": 0.039999999999999925,
+    "sole_net": 0.36,
+    "third_gross": 0.36,
+    "weak": 0.37521422724648174,
+    "strong": 0.8219697963558239,
+    "ordinary_threshold": 0.5624999999999998
+  },
+  "signs": {
+    "states": 256,
+    "nonlinear_trials": 120,
+    "projection_max_error": 2.220446049250313e-16,
+    "random_order_max_q": 0.0605637894780466,
+    "cancellation_kappa": 2097152.000000477,
+    "independent_q": 0.25,
+    "threewise_q": 0.5,
+    "pairwise_zero_cov_q": 1.0
+  },
+  "gram": {
+    "trials": 250,
+    "delta": 0.6623376623376624,
+    "q_atg_16d": 0.8225240233269845,
+    "q_single_ordinary_16d": 0.7624271267102914,
+    "near_slack": 0.17428130918468265,
+    "far_slack": 0.7010199645244926
+  },
+  "flow": {
+    "port_cases": 83521,
+    "failed_all": 0,
+    "failed_by_layout": [
+      1892,
+      1892,
+      8164,
+      8164
+    ],
+    "examples": [
+      {
+        "N": 8,
+        "joint_bound": 1.0,
+        "single_cut_bound": 0.2758843689103842,
+        "full_width": 22.627416997969522,
+        "four_term_width_with_fees": 26.0,
+        "max_kappa_for_ordinary_to_match": 1.9038663263142304
+      },
+      {
+        "N": 16,
+        "joint_bound": 0.6473343662328291,
+        "single_cut_bound": 0.07611218500908096,
+        "full_width": 45.254833995939045,
+        "four_term_width_with_fees": 46.0,
+        "max_kappa_for_ordinary_to_match": 2.916333838525882
+      },
+      {
+        "N": 24,
+        "joint_bound": 0.26041320347947366,
+        "single_cut_bound": 0.020998162127620703,
+        "full_width": 67.88225099390857,
+        "four_term_width_with_fees": 66.0,
+        "max_kappa_for_ordinary_to_match": 3.521606750762166
+      },
+      {
+        "N": 32,
+        "joint_bound": 0.10476044542651465,
+        "single_cut_bound": 0.005793064706856568,
+        "full_width": 90.50966799187809,
+        "four_term_width_with_fees": 86.0,
+        "max_kappa_for_ordinary_to_match": 4.252501528865553
+      },
+      {
+        "N": 48,
+        "joint_bound": 0.016953759136610437,
+        "single_cut_bound": 0.0004409228127378444,
+        "full_width": 135.76450198781714,
+        "four_term_width_with_fees": 126.0,
+        "max_kappa_for_ordinary_to_match": 6.20085705350683
+      },
+      {
+        "N": 64,
+        "joint_bound": 0.002743687731490439,
+        "single_cut_bound": 3.355959869782717e-05,
+        "full_width": 181.01933598375618,
+        "four_term_width_with_fees": 166.0,
+        "max_kappa_for_ordinary_to_match": 9.041884626501933
+      }
+    ]
+  },
+  "diffusion": {
+    "leader_net": 0.6699999999999999,
+    "post_net": 0.18020408163265306,
+    "hazard": 0.2,
+    "discount": 0.95,
+    "expected_lead": 5.0,
+    "discounted": 5.64489795918367
+  },
+  "endogenous_symmetric": [
+    {
+      "fee": 3.0,
+      "M": 8,
+      "prob": 0.028163870303927335,
+      "mean_active": 0.22531096243141868,
+      "impact": 0.27763520917552875,
+      "size": 1.9641410363439988,
+      "conditional_gross": 3.0,
+      "explained": 0.0388534451344776
+    },
+    {
+      "fee": 1.5,
+      "M": 8,
+      "prob": 0.13086981231178357,
+      "mean_active": 1.0469584984942686,
+      "impact": 0.5751867584355743,
+      "size": 1.1811462513459563,
+      "conditional_gross": 1.4999999999999996,
+      "explained": 0.22492722329738668
+    }
+  ],
+  "simulated_inputs": {
+    "trials": 200000,
+    "d": 16,
+    "mean": 7.875e-05,
+    "second_moment": 0.9990078125,
+    "q_empty_empirical": 0.0038865480609667404,
+    "q_empty_theory": 0.00390625,
+    "innovation_variance": 1,
+    "liquidity_variance": 4.0
+  }
+}

@@ -1,0 +1,21 @@
+PASS        120   raw service designs
+PASS         12   AP-free diagonal extractions
+PASS     59,049   weighted cuts
+PASS     13,858   unilateral price checks
+PASS    374,232   unilateral location checks
+PASS     13,004   technology and welfare cases
+PASS        185   pure grid profiles inspected
+PASS          4   rows of Table 1 and associated calculations
+PASS         36   entry and contract profiles in the discount comparison
+PASS    406,350   fixed-total schedules across 900 half-perimeters
+PASS        127   half-perimeters with opposite profit signs
+PASS          2   exact break-even schedules in that window
+PASS   1,749,660   tariff triples (exact integer arithmetic)
+PASS      7,260   pairs of fixed charges, including 50 with an open hiatus
+
+Break-even tariffs in Table 1 = 0.287652461702, 0.334026576313, 0.450000000000
+Sharp distance bound = 0.712214450449
+Equilateral g/t at the bound = 0.262595183184
+Half-perimeter threshold rho_* = 0.393892774775
+Critical z at rho = 0.435 is 0.222393202872
+No outside data. These checks do not replace the analytic proofs.

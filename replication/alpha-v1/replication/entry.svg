@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="344" viewBox="0 0 920 344" role="img" aria-labelledby="title">
+<title id="title">左图为固定冲击斜率下的净额跳跃，右图为线性最小平方报价下的价格解释比例与冲击斜率。</title>
+<text x="4.000" y="25.000" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#076965" text-anchor="start">A　固定斜率下，在场者的单期净额</text>
+<text x="480.000" y="25.000" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#076965" text-anchor="start">B　按订单流定价，信息含量与冲击斜率</text>
+<path d="M456.000 8.000L456.000 334.000" fill="none" stroke="#C4D5D5" stroke-width="1.1"/>
+<text x="39.000" y="279.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.0</text>
+<path d="M48.000 273.000L425.000 273.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="39.000" y="215.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.2</text>
+<path d="M48.000 209.000L425.000 209.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="39.000" y="151.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.4</text>
+<path d="M48.000 145.000L425.000 145.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="39.000" y="87.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.6</text>
+<path d="M48.000 81.000L425.000 81.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="48.000" y="56.000" font-family="Microsoft YaHei" font-size="15.5" font-weight="400" fill="#526A74" text-anchor="start">按势函数选择，虚线处新增一家</text>
+<text x="48.000" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">0.80</text>
+<text x="173.667" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">0.60</text>
+<text x="299.333" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">0.40</text>
+<text x="425.000" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">0.20</text>
+<text x="236.500" y="329.000" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#526A74" text-anchor="middle">全行业每期费用从高到低</text>
+<path d="M48.000 209.000L281.381 90.143" fill="none" stroke="#076965" stroke-width="3.65"/>
+<path d="M281.381 90.143L281.381 246.878" fill="none" stroke="#95532D" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="281.381" cy="90.143" r="4.3" fill="#FFFFFF" stroke="#076965" stroke-width="2.2"/>
+<circle cx="281.381" cy="246.878" r="4.3" fill="#076965" stroke="#076965" stroke-width="2.2"/>
+<path d="M281.381 246.878L401.063 185.925" fill="none" stroke="#076965" stroke-width="3.65"/>
+<path d="M401.063 185.925L401.063 250.425" fill="none" stroke="#95532D" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="401.063" cy="185.925" r="4.3" fill="#FFFFFF" stroke="#076965" stroke-width="2.2"/>
+<circle cx="401.063" cy="250.425" r="4.3" fill="#076965" stroke="#076965" stroke-width="2.2"/>
+<path d="M401.063 250.425L425.000 238.235" fill="none" stroke="#076965" stroke-width="3.65"/>
+<circle cx="173.667" cy="145.000" r="5.6" fill="#132D3B" stroke="#132D3B" stroke-width="2.2"/>
+<text x="164.667" y="132.000" font-family="Cambria" font-size="18" font-weight="700" fill="#132D3B" text-anchor="end">0.400</text>
+<circle cx="343.317" cy="215.335" r="5.6" fill="#132D3B" stroke="#132D3B" stroke-width="2.2"/>
+<text x="334.317" y="202.335" font-family="Cambria" font-size="18" font-weight="700" fill="#132D3B" text-anchor="end">0.180</text>
+<text x="82.000" y="229.000" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#526A74" text-anchor="start">一家</text>
+<text x="337.000" y="175.000" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#526A74" text-anchor="middle">两家</text>
+<text x="519.000" y="279.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.0</text>
+<path d="M528.000 273.000L898.000 273.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="519.000" y="231.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.2</text>
+<path d="M528.000 225.000L898.000 225.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="519.000" y="183.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.4</text>
+<path d="M528.000 177.000L898.000 177.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="519.000" y="135.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.6</text>
+<path d="M528.000 129.000L898.000 129.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="519.000" y="87.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="end">0.8</text>
+<path d="M528.000 81.000L898.000 81.000" fill="none" stroke="#C4D5D5" stroke-width="1.2"/>
+<text x="528.000" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">0%</text>
+<text x="620.500" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">25%</text>
+<text x="713.000" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">50%</text>
+<text x="805.500" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">75%</text>
+<text x="898.000" y="298.000" font-family="Cambria" font-size="18" font-weight="400" fill="#526A74" text-anchor="middle">100%</text>
+<text x="713.000" y="329.000" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#526A74" text-anchor="middle">每家独立进入的概率</text>
+<path d="M532.000 50.000L560.000 50.000" fill="none" stroke="#076965" stroke-width="3.0"/>
+<text x="568.000" y="56.000" font-family="Microsoft YaHei" font-size="15.5" font-weight="400" fill="#526A74" text-anchor="start">价格解释比例</text>
+<path d="M724.000 50.000L752.000 50.000" fill="none" stroke="#95532D" stroke-width="3.0" stroke-dasharray="9 5"/>
+<text x="760.000" y="56.000" font-family="Microsoft YaHei" font-size="15.5" font-weight="400" fill="#526A74" text-anchor="start">冲击斜率 / 风险系数</text>
+<polyline points="528.000,273.000 531.700,239.935 535.400,219.287 539.100,203.793 542.800,191.374 546.500,181.068 550.200,172.326 553.900,164.800 557.600,158.247 561.300,152.495 565.000,147.411 568.700,142.894 572.400,138.862 576.100,135.251 579.800,132.007 583.500,129.083 587.200,126.444 590.900,124.057 594.600,121.894 598.300,119.933 602.000,118.152 605.700,116.533 609.400,115.062 613.100,113.724 616.800,112.506 620.500,111.399 624.200,110.393 627.900,109.478 631.600,108.648 635.300,107.895 639.000,107.212 642.700,106.595 646.400,106.039 650.100,105.537 653.800,105.088 657.500,104.685 661.200,104.327 664.900,104.009 668.600,103.729 672.300,103.484 676.000,103.272 679.700,103.090 683.400,102.936 687.100,102.808 690.800,102.705 694.500,102.625 698.200,102.566 701.900,102.527 705.600,102.507 709.300,102.504 713.000,102.517 716.700,102.545 720.400,102.588 724.100,102.644 727.800,102.712 731.500,102.792 735.200,102.882 738.900,102.983 742.600,103.094 746.300,103.213 750.000,103.341 753.700,103.476 757.400,103.619 761.100,103.769 764.800,103.925 768.500,104.087 772.200,104.255 775.900,104.428 779.600,104.606 783.300,104.789 787.000,104.976 790.700,105.166 794.400,105.361 798.100,105.559 801.800,105.760 805.500,105.965 809.200,106.172 812.900,106.382 816.600,106.594 820.300,106.808 824.000,107.025 827.700,107.243 831.400,107.464 835.100,107.685 838.800,107.909 842.500,108.133 846.200,108.359 849.900,108.586 853.600,108.814 857.300,109.043 861.000,109.273 864.700,109.503 868.400,109.734 872.100,109.966 875.800,110.198 879.500,110.431 883.200,110.664 886.900,110.897 890.600,111.130 894.300,111.364 898.000,111.597" fill="none" stroke="#95532D" stroke-width="3.4" stroke-dasharray="8 5"/>
+<circle cx="898.000" cy="111.597" r="3.6" fill="#95532D" stroke="#95532D" stroke-width="2.2"/>
+<polyline points="528.000,273.000 531.700,270.942 535.400,267.189 539.100,262.855 542.800,258.288 546.500,253.648 550.200,249.020 553.900,244.453 557.600,239.978 561.300,235.610 565.000,231.360 568.700,227.233 572.400,223.229 576.100,219.349 579.800,215.591 583.500,211.952 587.200,208.430 590.900,205.019 594.600,201.717 598.300,198.520 602.000,195.423 605.700,192.422 609.400,189.515 613.100,186.696 616.800,183.963 620.500,181.312 624.200,178.739 627.900,176.242 631.600,173.817 635.300,171.461 639.000,169.172 642.700,166.947 646.400,164.783 650.100,162.677 653.800,160.629 657.500,158.635 661.200,156.693 664.900,154.801 668.600,152.957 672.300,151.161 676.000,149.409 679.700,147.700 683.400,146.033 687.100,144.405 690.800,142.817 694.500,141.266 698.200,139.751 701.900,138.270 705.600,136.823 709.300,135.409 713.000,134.026 716.700,132.673 720.400,131.350 724.100,130.055 727.800,128.787 731.500,127.546 735.200,126.331 738.900,125.141 742.600,123.974 746.300,122.832 750.000,121.712 753.700,120.614 757.400,119.537 761.100,118.481 764.800,117.446 768.500,116.430 772.200,115.432 775.900,114.454 779.600,113.493 783.300,112.550 787.000,111.624 790.700,110.714 794.400,109.820 798.100,108.942 801.800,108.080 805.500,107.232 809.200,106.398 812.900,105.579 816.600,104.773 820.300,103.981 824.000,103.201 827.700,102.435 831.400,101.680 835.100,100.938 838.800,100.208 842.500,99.489 846.200,98.781 849.900,98.084 853.600,97.398 857.300,96.722 861.000,96.057 864.700,95.401 868.400,94.756 872.100,94.120 875.800,93.493 879.500,92.875 883.200,92.266 886.900,91.666 890.600,91.074 894.300,90.491 898.000,89.916" fill="none" stroke="#076965" stroke-width="3.4" />
+<circle cx="898.000" cy="89.916" r="3.6" fill="#076965" stroke="#076965" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,18 @@
+PASS
+Capacity maximizers independently checked: 2160
+Dual vs exhaustive allocation: 180
+Long-task formula comparisons: 804
+Conditional licence checks: 2666
+Strict cost witnesses, all 0 <= r <= m <= 16: 5049
+Share checks, all 0 <= r <= m <= 16: 2907
+Share checks at exact crossings: 969
+Rational strict component counts: 180 cost and 180 bargaining-share problems
+Hand example: ties at 2/5, 32/65 and 8/13
+Coordinate construction: w = 1,...,4
+Six sample crossing values:
+0.116616398263
+0.264046790027
+0.539294702875
+0.684210526316
+0.819311977157
+1.285714285714

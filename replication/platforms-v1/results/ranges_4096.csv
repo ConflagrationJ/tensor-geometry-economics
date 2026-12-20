@@ -1,0 +1,10 @@
+n,h_first,h_last,entry,welfare
+4096,0,435,no,zero
+4096,436,606,unresolved,unresolved
+4096,607,1655,yes,negative
+4096,1656,1936,yes,unresolved
+4096,1937,2159,yes,positive
+4096,2160,2440,yes,unresolved
+4096,2441,3489,yes,negative
+4096,3490,3660,unresolved,unresolved
+4096,3661,4096,no,zero
