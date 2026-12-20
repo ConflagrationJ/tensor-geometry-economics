@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "scalar_checks": 323,
+  "diagnostics": {
+    "train": {
+      "n": 5040,
+      "event_count": 1800,
+      "raw_q": 0.35714285714285715,
+      "support_of_16_ratios": 16,
+      "support_of_256_joint_signs": 249,
+      "m_256": 0,
+      "M_256": 16.152380952380952
+    },
+    "holdout": {
+      "n": 3771,
+      "event_count": 1434,
+      "raw_q": 0.38027048528241847,
+      "support_of_16_ratios": 16,
+      "support_of_256_joint_signs": 245,
+      "m_256": 0,
+      "M_256": 18.193582604083797
+    }
+  }
+}

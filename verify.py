@@ -10,6 +10,7 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parent
 MANIFESTS = {
     'SHA256SUMS.txt': '8437bc0a6bb7ed57ea872182da243e31afc5c830e1aa12dfb7f794a879ae50a4',
+    'SHA256SUMS-r2.txt': '856419a5d9e302c034fda3a43a215e907df6e895359dad464cadcf6fc90c1e7d',
 }
 
 
